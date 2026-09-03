@@ -1,47 +1,98 @@
-# 👋 Hi, I'm J. Leigh
+# CocoaGadget Architecture Lab
 
-I build and study data systems with a focus on **Data Engineering, Architecture, and Governance**.
+> **I had a question. So I built a world where I could find out.**
 
-My background is in healthcare operations, where I spent years working with the workflows, data, systems, and people behind patient access and clinical operations. I'm now bringing that domain experience into technical work.
+I build simulated systems to investigate how data, infrastructure, and organizations behave when reality stops cooperating with the design.
 
-## 🔨 What I'm Building
+My background is in healthcare operations, where I spent years working across the workflows, systems, data, and people behind patient access and clinical operations.
 
-- 🗃️ Data engineering projects — SQL, pipelines, modeling, validation, and data quality
-- ⚙️ Workflow automation — REST APIs, JSON, Make, Jira, Confluence, and AI-assisted reporting
-- 🏥 Healthcare data systems — operational analytics, patient access, and trustworthy data
-- 🏗️ Architecture & governance — lineage, controls, reliability, risk, and system documentation
-- 🧪 Failure investigations — deliberately breaking systems, debugging them, and documenting what failed and why
+Now I use that experience as a starting point for building, breaking, investigating, and rebuilding technical systems.
 
-## 🧭 Current Focus
+## 🔬 The Lab
 
-**Data → Engineering → Architecture → Governance**
+### 🔎 Data Forensics
+**What happened?**
 
-I'm especially interested in the engineering decisions that make data systems reliable, understandable, maintainable, and trustworthy.
+Investigating data across systems, reconstructing events from incomplete evidence, testing assumptions, and determining what can actually be proven.
 
-## 📌 Featured Work
+**Current investigation:** *The Data That Refuses to Die* — in development.
 
-### AI Workflow Automation Portfolio
-Three self-directed automation prototypes exploring APIs, orchestration, structured data, AI-assisted processing, and automated reporting.
+A third-party AI system has supposedly been decommissioned and its customer data removed.
 
+The assignment is simple:
+
+**Prove it.**
+
+---
+
+### 🏚️ AI Archaeology
+**What did we inherit?**
+
+A longitudinal experiment in inheriting an organization whose original technical team is gone but whose systems are still running.
+
+The work: discover what exists, reconstruct dependencies and ownership, determine what can be trusted, and decide what can be safely changed.
+
+---
+
+### 🖥️ Data Center Reliability
+**How do we keep it operating?**
+
+Experiments in infrastructure reliability, capacity, power, cooling, workload prioritization, failure recovery, and the data required to understand what a facility is actually doing.
+
+---
+
+### ⚡ Critical Infrastructure
+**How do we protect and modernize systems society cannot afford to lose?**
+
+Long-horizon investigations into legacy infrastructure, IT/OT dependencies, resilience, modernization, data architecture, governance, and emerging technology risk.
+
+## 🧭 How I Work
+
+The lab follows a simple cycle:
+
+**Build → Observe → Break → Investigate → Remediate → Retest → Document**
+
+A system working is not enough.
+
+I want to know:
+
+- What happens when an assumption is wrong?
+- What evidence proves the system is behaving as expected?
+- What survives when a component fails?
+- Can another person understand what happened?
+- Can they safely inherit what remains?
+
+**Documentation is part of the system.**
+
+## 📂 Earlier Builds
+
+The lab didn't start here.
+
+Earlier projects remain in this repository history as evidence of the learning process — including SQL investigations, healthcare data analysis, workflow automation, debugging, incorrect assumptions, corrections, and progressively more complex system work.
+
+### AI Workflow Automation
 - Jira Ticket Triage Bot
 - AI Sprint Report Generator
 - Confluence Weekly Digest
 
-### CocoaGadget Architecture Lab
-A longitudinal engineering lab where I build, break, investigate, and improve data systems while documenting architecture decisions and failure modes.
+These projects explore APIs, orchestration, structured data, AI-assisted processing, and automated reporting.
 
-## 🧰 Working With
+## 🧰 Current Technical Work
 
-`SQL` · `Python` · `REST APIs` · `JSON` · `Git/GitHub` · `Linux/Bash` · `Jira` · `Confluence` · `Make`
+`SQL` · `Python` · `REST APIs` · `JSON` · `Git/GitHub` · `Linux/Bash` · `Databricks` · `Jira` · `Confluence` · `Make`
 
-Currently deepening my work in data engineering, cloud infrastructure, data architecture, and governance.
+Tools are added when the problem requires them.
 
-## 🌱 How I Work
+## 🧪 A Note on AI
 
-I care about understanding **why systems work, how they fail, and how to make them trustworthy enough for someone else to operate.**
+AI may be used as a simulation engine, synthetic artifact generator, or technical tutor.
 
-Documentation is part of the system.
+When used in an investigation, it does not make the investigative decisions for me.
+
+The hypotheses, queries, evidence assessment, remediation decisions, and conclusions are mine.
 
 ---
 
-📍 Building in public at **@cocoagadget**
+**Service. Stewardship. Trustworthy AI requires trustworthy data.**
+
+📍 **@cocoagadget**
