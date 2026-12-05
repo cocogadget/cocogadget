@@ -1,98 +1,28 @@
-# CocoaGadget Architecture Lab
+# CocoaGadget
 
-> **I had a question. So I built a world where I could find out.**
+**Independent inquiry. Evidence. Accountability.**
 
-I build simulated systems to investigate how data, infrastructure, and organizations behave when reality stops cooperating with the design.
+I had a question. So I built a world where I could find out.
 
-My background is in healthcare operations, where I spent years working across the workflows, systems, data, and people behind patient access and clinical operations.
+CocoaGadget is my independent research and technical portfolio. My starting point is healthcare operations: auditing records, reconciling information across systems, and documenting exceptions so another person can follow the evidence. Here I use simulations, data analysis, and documented evaluations to ask what a system is doing, what the evidence supports, and who is accountable when something goes wrong.
 
-Now I use that experience as a starting point for building, breaking, investigating, and rebuilding technical systems.
+## Areas of Inquiry
 
-## 🔬 The Lab
+- **Artificial Intelligence**: How do we evaluate AI outputs, constrain agent authority, and keep people accountable for consequential decisions?
+- **Digital Trust**: What makes an identity, access decision, data lineage claim, or record trustworthy?
+- **Enterprise Assurance**: How do we turn policies and risk claims into controls that can be tested and findings another person can verify?
+- **Critical Systems**: How do healthcare and other essential systems handle dependency failures, disruption, and recovery?
 
-### 🔎 Data Forensics
-**What happened?**
+## Featured work
 
-Investigating data across systems, reconstructing events from incomplete evidence, testing assumptions, and determining what can actually be proven.
+1. **[The Data That Refuses to Die](https://github.com/cocogadget/data-that-refuses-to-die)**: A three-agent Python prototype investigating whether data survives a simulated healthcare system retirement. It uses synthetic evidence, preserves baseline errors and retests, and separates supported claims from contradictions and open questions. The verifier is another model, not independent proof.
+2. **[Retail Customer Interest & Conversion](https://github.com/cocogadget/retail-customer-interest-conversion)**: A Databricks SQL and AI/BI analysis of same-order product matches using simulated retail data. It preserves unmapped product IDs and does not equate a click with purchase intent or lost revenue.
+3. **Gemini for Healthcare | Independent research in progress**: An assessment of agent identity and access, human approval for consequential actions, accountability, and proposed control tests. This is not a deployed clinical system, completed evaluation, or vendor-affiliated project.
 
-**Current investigation:** *The Data That Refuses to Die* — in development.
+## How I work
 
-A third-party AI system has supposedly been decommissioned and its customer data removed.
+State the question. Record the scope and assumptions. Identify the evidence. Test the claim. Preserve what failed. Document what remains unknown.
 
-The assignment is simple:
+AI can help generate synthetic artifacts, explore hypotheses, and draft findings. Model output is not source evidence. I remain accountable for the conclusions I publish.
 
-**Prove it.**
-
----
-
-### 🏚️ AI Archaeology
-**What did we inherit?**
-
-A longitudinal experiment in inheriting an organization whose original technical team is gone but whose systems are still running.
-
-The work: discover what exists, reconstruct dependencies and ownership, determine what can be trusted, and decide what can be safely changed.
-
----
-
-### 🖥️ Data Center Reliability
-**How do we keep it operating?**
-
-Experiments in infrastructure reliability, capacity, power, cooling, workload prioritization, failure recovery, and the data required to understand what a facility is actually doing.
-
----
-
-### ⚡ Critical Infrastructure
-**How do we protect and modernize systems society cannot afford to lose?**
-
-Long-horizon investigations into legacy infrastructure, IT/OT dependencies, resilience, modernization, data architecture, governance, and emerging technology risk.
-
-## 🧭 How I Work
-
-The lab follows a simple cycle:
-
-**Build → Observe → Break → Investigate → Remediate → Retest → Document**
-
-A system working is not enough.
-
-I want to know:
-
-- What happens when an assumption is wrong?
-- What evidence proves the system is behaving as expected?
-- What survives when a component fails?
-- Can another person understand what happened?
-- Can they safely inherit what remains?
-
-**Documentation is part of the system.**
-
-## 📂 Earlier Builds
-
-The lab didn't start here.
-
-Earlier projects remain in this repository history as evidence of the learning process — including SQL investigations, healthcare data analysis, workflow automation, debugging, incorrect assumptions, corrections, and progressively more complex system work.
-
-### AI Workflow Automation
-- Jira Ticket Triage Bot
-- AI Sprint Report Generator
-- Confluence Weekly Digest
-
-These projects explore APIs, orchestration, structured data, AI-assisted processing, and automated reporting.
-
-## 🧰 Current Technical Work
-
-`SQL` · `Python` · `REST APIs` · `JSON` · `Git/GitHub` · `Linux/Bash` · `Databricks` · `Jira` · `Confluence` · `Make`
-
-Tools are added when the problem requires them.
-
-## 🧪 A Note on AI
-
-AI may be used as a simulation engine, synthetic artifact generator, or technical tutor.
-
-When used in an investigation, it does not make the investigative decisions for me.
-
-The hypotheses, queries, evidence assessment, remediation decisions, and conclusions are mine.
-
----
-
-**Service. Stewardship. Trustworthy AI requires trustworthy data.**
-
-📍 **@cocoagadget**
+[Architecture Lab](https://github.com/cocogadget/cocoagadget-architecture-lab) · [Earlier workflow experiments](https://github.com/cocogadget/ai-workflow-automation-portfolio) · [Healthcare referral SQL investigation](https://github.com/cocogadget/healthcare-referral-sql-investigation)
